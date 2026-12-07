@@ -1,0 +1,6 @@
+:HL["/nazra-demo/_next/static/chunks/1z10z2_13ffn5.css","style"]
+:HL["/nazra-demo/_next/static/chunks/244xh0jktohky.css","style"]
+:HL["/nazra-demo/fonts/plex-arabic-400-arabic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"v_-Am3MBgC3fhsc7xj3Og","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
