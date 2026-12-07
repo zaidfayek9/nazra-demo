@@ -3,4 +3,4 @@
 :HL["/nazra-demo/fonts/plex-arabic-400-arabic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/nazra-demo/_next/static/chunks/244xh0jktohky.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"2Y3lAJbv9yksNeo3xMFrL","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"GFC8-_4iW90Vdfl3l71Bd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
